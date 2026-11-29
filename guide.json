@@ -4,459 +4,459 @@
   "programs": {
     "a7tv": {
       "channel": "A7 TV",
-      "current": "Spune-mi CUM!",
-      "start": "00:00",
-      "end": "01:00",
-      "next": "Ora de studiu de la Viena",
-      "nextStart": "01:00"
+      "current": "De vorbă cu Doctorul",
+      "start": "05:00",
+      "end": "06:00",
+      "next": "RESTART",
+      "nextStart": "06:00"
     },
     "acasatv": {
       "channel": "Acasă TV",
-      "current": "Sub semnul iubirii",
-      "start": "00:00",
-      "end": "01:00",
-      "next": "Leyla",
-      "nextStart": "01:00"
+      "current": "Drumul catre Soare",
+      "start": "03:00",
+      "end": "06:00",
+      "next": "Rubi",
+      "nextStart": "06:00"
     },
     "agrotv": {
       "channel": "Agro TV",
-      "current": "Stirile Agro TV",
-      "start": "00:00",
-      "end": "02:00",
-      "next": "Ce vor Plantele",
-      "nextStart": "02:00"
+      "current": "Teleshopping",
+      "start": "05:30",
+      "end": "06:00",
+      "next": "Retrospectiva Stiri",
+      "nextStart": "06:00"
     },
     "alephnews": {
       "channel": "Aleph News",
-      "current": "Știu",
-      "start": "00:55",
-      "end": "02:55",
-      "next": "Știrile",
-      "nextStart": "02:55"
+      "current": "Știu Pe Ce Lume Trăiesc",
+      "start": "03:55",
+      "end": "05:55",
+      "next": "InSecuritate",
+      "nextStart": "05:55"
     },
     "alfaomegatv": {
       "channel": "Alfa Omega TV",
-      "current": "Puterea rugăciunii",
-      "start": "00:30",
-      "end": "01:00",
-      "next": "Rugul Aprins",
-      "nextStart": "01:00"
+      "current": "Muzică",
+      "start": "05:30",
+      "end": "06:00",
+      "next": "Perspective: Israel și Orientul Mijlociu",
+      "nextStart": "06:00"
     },
     "amc": {
       "channel": "AMC",
-      "current": "6 Gloanțe",
-      "start": "00:15",
-      "end": "02:50",
-      "next": "Legea puterii",
-      "nextStart": "02:50"
+      "current": "Close Up",
+      "start": "05:25",
+      "end": "06:00",
+      "next": "Zoom In",
+      "nextStart": "06:00"
     },
     "animalplanet": {
       "channel": "Animal Planet",
-      "current": "Am fost vânat",
-      "start": "00:00",
-      "end": "01:00",
-      "next": "Costa Rica sălbatică",
-      "nextStart": "01:00"
+      "current": "Indigenii din Alaska",
+      "start": "05:30",
+      "end": "06:15",
+      "next": "Pisici infernale",
+      "nextStart": "06:15"
     },
     "antena1": {
       "channel": "Antena 1",
-      "current": "Chefi la cuțite",
-      "start": "00:00",
-      "end": "03:30",
+      "current": "Furnicuțele",
+      "start": "04:15",
+      "end": "06:00",
       "next": "Observator",
-      "nextStart": "03:30"
+      "nextStart": "06:00"
     },
     "antena3cnn": {
       "channel": "Antena 3 CNN",
-      "current": "Ştiri",
-      "start": "00:00",
-      "end": "01:00",
-      "next": "Decisiv cu Catalina Porumbel , reluare",
-      "nextStart": "01:00"
+      "current": "News Hour with CNN",
+      "start": "05:00",
+      "end": "06:00",
+      "next": "Știrile dimineții",
+      "nextStart": "06:00"
     },
     "antenastars": {
       "channel": "Antena Stars",
-      "current": "Acces direct",
-      "start": "00:00",
-      "end": "02:45",
-      "next": "Spynews Tv Live",
-      "nextStart": "02:45"
+      "current": "Știrile Antena Stars",
+      "start": "04:30",
+      "end": "06:00",
+      "next": "Lumea Nevăzută",
+      "nextStart": "06:00"
     },
     "axn": {
       "channel": "AXN",
-      "current": "Interstellar: Călătorind prin univers",
-      "start": "23:55",
-      "end": "03:05",
-      "next": "CSI - Crime și investigații",
-      "nextStart": "03:05"
+      "current": "Recrutul",
+      "start": "05:10",
+      "end": "05:50",
+      "next": "Recrutul",
+      "nextStart": "05:50"
     },
     "axnblack": {
       "channel": "AXN Black",
-      "current": "Stargate SG-1",
-      "start": "00:50",
-      "end": "01:35",
-      "next": "Stargate SG-1",
-      "nextStart": "01:35"
+      "current": "Renegatul",
+      "start": "05:35",
+      "end": "07:20",
+      "next": "O lume dispărută",
+      "nextStart": "07:20"
     },
     "axnspin": {
       "channel": "AXN Spin",
-      "current": "Surviving Evil",
-      "start": "00:42",
-      "end": "01:29",
-      "next": "World's Most Dangerous Prisoners",
-      "nextStart": "01:29"
+      "current": "Chateau Diy",
+      "start": "05:18",
+      "end": "06:02",
+      "next": "Chateau Diy",
+      "nextStart": "06:02"
     },
     "axnwhite": {
       "channel": "AXN White",
       "current": "Cu sânge rece",
-      "start": "00:45",
-      "end": "01:30",
-      "next": "Comisarul Rex",
-      "nextStart": "01:30"
+      "start": "05:20",
+      "end": "06:00",
+      "next": "Crăciunul în care am găsit dragostea",
+      "nextStart": "07:15"
     },
     "b1tv": {
       "channel": "B1 TV",
-      "current": "Bună, România!",
-      "start": "00:00",
-      "end": "01:50",
-      "next": "Politica zilei",
-      "nextStart": "01:50"
+      "current": "Special B1",
+      "start": "04:10",
+      "end": "07:00",
+      "next": "Bună dimineața, România!",
+      "nextStart": "07:00"
     },
     "bbcearth": {
       "channel": "BBC Earth",
-      "current": "Ben Fogle: Lumi pierdute",
-      "start": "00:40",
-      "end": "01:45",
-      "next": "Sub zero grade",
-      "nextStart": "01:45"
+      "current": "Aventura chinezească a lui Ben Fogle",
+      "start": "04:50",
+      "end": "06:25",
+      "next": "Curiozitățile naturale ale lui David Attenborough",
+      "nextStart": "06:25"
     },
     "bbcfirst": {
       "channel": "BBC First",
-      "current": "Luther",
-      "start": "00:15",
-      "end": "01:25",
-      "next": "Luther",
-      "nextStart": "01:25"
+      "current": "Părintele Brown",
+      "start": "04:55",
+      "end": "05:40",
+      "next": "Cina de vineri",
+      "nextStart": "05:40"
     },
     "bollywoodfilm": {
       "channel": "Bollywood Film",
-      "current": "Fericire și tristețe",
-      "start": "00:05",
-      "end": "03:40",
-      "next": "Nume de cod - Bell Bottom",
-      "nextStart": "03:40"
+      "current": "Nume de cod - Bell Bottom",
+      "start": "03:40",
+      "end": "06:00",
+      "next": "Legenda lui Bhagat Singh",
+      "nextStart": "06:00"
     },
     "cartoonito": {
       "channel": "Cartoonito",
-      "current": "Grizzy şi lemingii",
-      "start": "00:55",
-      "end": "01:05",
-      "next": "Grizzy şi lemingii",
-      "nextStart": "01:05"
+      "current": "Ciupi-Ciupi și ciupercuțele",
+      "start": "05:30",
+      "end": "05:40",
+      "next": "Ciupi-Ciupi și ciupercuțele",
+      "nextStart": "05:40"
     },
     "cartoonnetwork": {
       "channel": "Cartoon Network",
       "current": "Uimitoarea lume a lui Gumball",
-      "start": "00:50",
-      "end": "01:00",
+      "start": "05:30",
+      "end": "05:40",
       "next": "Uimitoarea lume a lui Gumball",
-      "nextStart": "01:00"
+      "nextStart": "05:40"
     },
     "cinemaraton": {
       "channel": "Cinemaraton",
-      "current": "Amintește-ți",
-      "start": "00:35",
-      "end": "02:25",
-      "next": "Mo",
-      "nextStart": "02:25"
+      "current": "Șah la rege",
+      "start": "05:10",
+      "end": "06:30",
+      "next": "VIZITA",
+      "nextStart": "07:45"
     },
     "cinemax": {
       "channel": "Cinemax",
-      "current": "CJ7 - Jucăria misterioasă",
-      "start": "00:15",
-      "end": "01:40",
-      "next": "Soarele nu va mai străluci",
-      "nextStart": "01:40"
+      "current": "Lumină în întuneric",
+      "start": "05:35",
+      "end": "07:00",
+      "next": "Barry Seal: Trafic în stil American",
+      "nextStart": "07:00"
     },
     "cinemax2": {
       "channel": "Cinemax 2",
-      "current": "Respect",
-      "start": "23:05",
-      "end": "01:25",
-      "next": "Köln 75",
-      "nextStart": "01:25"
+      "current": "Ave, Cezar!",
+      "start": "05:15",
+      "end": "07:00",
+      "next": "Ministrul francez",
+      "nextStart": "07:00"
     },
     "comedycentral": {
       "channel": "Comedy Central",
-      "current": "Iubirea bat-o vina",
-      "start": "00:50",
-      "end": "01:15",
-      "next": "Iubirea bat-o vina",
-      "nextStart": "01:15"
+      "current": "Beton!",
+      "start": "05:25",
+      "end": "06:00",
+      "next": "Tătic pe bune",
+      "nextStart": "06:00"
     },
     "credotv": {
       "channel": "Credo TV",
-      "current": "Învățături Din Templu (r)",
-      "start": "00:00",
-      "end": "01:00",
-      "next": "Puterea Cuvintelor (r)",
-      "nextStart": "01:00"
+      "current": "Planul Profetic Al Istoriei (r)",
+      "start": "05:30",
+      "end": "06:00",
+      "next": "Vieți Transformate (r)",
+      "nextStart": "06:00"
     },
     "crimeinvestigation": {
       "channel": "Crime + Investigation",
-      "current": "Vânătorul de criminali",
-      "start": "00:30",
-      "end": "01:15",
-      "next": "Vânătorul de criminali",
-      "nextStart": "01:15"
+      "current": "Crime din gelozie",
+      "start": "05:10",
+      "end": "06:05",
+      "next": "Primele 48 de ore",
+      "nextStart": "06:05"
     },
     "digi24": {
       "channel": "Digi 24",
-      "current": "Focus Europa",
-      "start": "00:30",
-      "end": "01:00",
-      "next": "Ediție specială 21-23 (r)",
-      "nextStart": "01:00"
+      "current": "Știri 18-19 (r)",
+      "start": "04:00",
+      "end": "06:00",
+      "next": "Știrile dimineții",
+      "nextStart": "06:00"
     },
     "digianimalworld": {
       "channel": "Digi Animal World",
-      "current": "Maldive, regatul apelor",
-      "start": "00:50",
-      "end": "02:50",
-      "next": "Închiderea programului",
-      "nextStart": "02:50"
+      "current": "Închiderea programului",
+      "start": "02:40",
+      "end": "08:00",
+      "next": "Sălbatic e câmpul de luptă",
+      "nextStart": "08:00"
     },
     "digisport1": {
       "channel": "Digi Sport 1",
-      "current": "Stirile Digi Sport",
-      "start": "00:00",
-      "end": "01:15",
-      "next": "Fotbal Club",
-      "nextStart": "01:15"
+      "current": "Superliga: Petrolul-FC Arges Etapa 17",
+      "start": "04:15",
+      "end": "06:00",
+      "next": "Avancronica 1X2",
+      "nextStart": "06:00"
     },
     "digisport2": {
       "channel": "Digi Sport 2",
-      "current": "Tenis: Cupa Davis Final 8 – semifinale",
-      "start": "00:30",
-      "end": "02:00",
-      "next": "Tenis: Cupa Davis Final 8 – semifinale",
-      "nextStart": "02:00"
+      "current": "Ice Dance (Free Dance) Patinaj Artistic:ISU Grand Prix Tokyo",
+      "start": "05:00",
+      "end": "06:30",
+      "next": "Stirile Digi Sport",
+      "nextStart": "06:30"
     },
     "digisport3": {
       "channel": "Digi Sport 3",
       "current": "Stirile Digi Sport",
-      "start": "00:30",
-      "end": "01:00",
-      "next": "Serie A: Avanpremiera Etapa 13",
-      "nextStart": "01:00"
+      "start": "05:30",
+      "end": "06:30",
+      "next": "Champions League: Magazin Episodul 13",
+      "nextStart": "06:30"
     },
     "digisport4": {
       "channel": "Digi Sport 4",
-      "current": "Patinaj artistic: ISU Grand Prix Tokyo",
-      "start": "23:30",
-      "end": "05:15",
-      "next": "Rugby: Fiji-Italia Nations Championship (meci pentru locul 5)",
-      "nextStart": "05:15"
+      "current": "Rugby: Fiji-Italia Nations Championship (meci pentru locul 5)",
+      "start": "05:15",
+      "end": "07:00",
+      "next": "Superliga: FCSB-Csikszereda Etapa 17",
+      "nextStart": "07:00"
     },
     "digiworld": {
       "channel": "Digi World",
-      "current": "Ţinutul Buzăului - Lemnul",
-      "start": "00:35",
-      "end": "01:15",
-      "next": "Filler Digipedia – Pamant Plat",
-      "nextStart": "01:15"
+      "current": "Poporul împotriva Ku Klux Klan",
+      "start": "05:15",
+      "end": "06:00",
+      "next": "Superconstrucţii antice",
+      "nextStart": "06:00"
     },
     "discoverychannel": {
       "channel": "Discovery Channel",
-      "current": "Whiskey în afara legii",
-      "start": "00:00",
-      "end": "01:00",
-      "next": "Whiskey în afara legii",
-      "nextStart": "01:00"
+      "current": "Comori arhitecturale recuperate",
+      "start": "05:12",
+      "end": "06:00",
+      "next": "Căsuţe în copaci",
+      "nextStart": "06:00"
     },
     "disneychannel": {
       "channel": "Disney Channel",
-      "current": "Ayla & The Mirrors: Season 1",
-      "start": "00:45",
-      "end": "01:20",
-      "next": "Taffy",
-      "nextStart": "01:20"
+      "current": "Băiat, fată, etc",
+      "start": "05:35",
+      "end": "05:45",
+      "next": "Băiat, fată, etc",
+      "nextStart": "05:45"
     },
     "disneyjunior": {
       "channel": "Disney Junior",
-      "current": "Super Pisicuțe",
-      "start": "00:30",
-      "end": "01:00",
-      "next": "Super Pisicuțe",
-      "nextStart": "01:00"
+      "current": "Păienjenelul Marvel Și Prietenii Lui Uimitori",
+      "start": "05:35",
+      "end": "06:00",
+      "next": "Clubul Lui Mickey Mouse Plus",
+      "nextStart": "06:00"
     },
     "diva": {
       "channel": "Diva",
-      "current": "Douăsprezece întâlniri până la Crăciun",
-      "start": "00:00",
-      "end": "01:00",
-      "next": "Douăsprezece întâlniri până la Crăciun",
-      "nextStart": "01:00"
+      "current": "Crăciunul lui Holly",
+      "start": "04:00",
+      "end": "06:00",
+      "next": "Un Crăciun la Podgorie",
+      "nextStart": "06:00"
     },
     "dizitv": {
       "channel": "Dizi TV",
-      "current": "Putere și glorie",
-      "start": "00:15",
-      "end": "01:05",
-      "next": "Putere și glorie",
-      "nextStart": "01:05"
+      "current": "Campionul",
+      "start": "05:05",
+      "end": "06:00",
+      "next": "Hold My Hand, Soldier",
+      "nextStart": "06:00"
     },
     "ducktv": {
       "channel": "Duck TV",
-      "current": "Imagini fascinante",
-      "start": "00:58",
-      "end": "01:01",
-      "next": "Grupurile",
-      "nextStart": "01:01"
+      "current": "Familia Castor",
+      "start": "05:38",
+      "end": "05:40",
+      "next": "Partenerii de joacă",
+      "nextStart": "05:40"
     },
     "emitv": {
       "channel": "EMI TV",
       "current": "Direct pentru tine",
-      "start": "22:00",
-      "end": "01:00",
+      "start": "01:00",
+      "end": "08:00",
       "next": "Direct pentru tine",
-      "nextStart": "01:00"
+      "nextStart": "08:00"
     },
     "epicdrama": {
       "channel": "Epic Drama",
-      "current": "Detectivul Murdoch",
-      "start": "00:50",
-      "end": "01:50",
-      "next": "Joan",
-      "nextStart": "01:50"
+      "current": "Miss Marple",
+      "start": "03:45",
+      "end": "05:40",
+      "next": "Toate viețuitoarele mari și mici",
+      "nextStart": "05:40"
     },
     "etnotv": {
       "channel": "Etno TV",
       "current": "Cântece pentru cei dragi",
-      "start": "23:00",
-      "end": "04:00",
-      "next": "Matinali și populari",
-      "nextStart": "04:00"
+      "start": "05:30",
+      "end": "07:00",
+      "next": "Cântece pentru cei dragi",
+      "nextStart": "07:00"
     },
     "euronewsromania": {
       "channel": "Euronews România",
-      "current": "News.",
-      "start": "00:42",
-      "end": "01:00",
-      "next": "Global Week-End",
-      "nextStart": "01:00"
+      "current": "News",
+      "start": "05:35",
+      "end": "05:47",
+      "next": "Made in europe",
+      "nextStart": "05:47"
     },
     "eurosport1": {
       "channel": "Eurosport 1",
-      "current": "Navigaţie SailGP : Curse la limită",
-      "start": "00:30",
-      "end": "01:00",
-      "next": "Schi fond: Cupa Mondială - Ruka - 10 Km stil clasic Feminin",
-      "nextStart": "01:00"
+      "current": "Schi alpin: Cupa Mondială - Gurgl - Slalom Masculin",
+      "start": "05:00",
+      "end": "06:00",
+      "next": "Schi alpin: Cupa Mondială - Gurgl - Slalom Masculin",
+      "nextStart": "06:00"
     },
     "eurosport2": {
       "channel": "Eurosport 2",
-      "current": "Schi acrobatic: Cupa Mondială - Innsbruck - Big Air",
-      "start": "00:05",
-      "end": "01:00",
-      "next": "Biatlon: Cupa Mondială - Kontiolahti - Individual Feminin",
-      "nextStart": "01:00"
+      "current": "Schi alpin: Cupa Mondială - Gurgl - Slalom Masculin",
+      "start": "05:00",
+      "end": "06:00",
+      "next": "Snooker: Openul Shenzhen - Finala",
+      "nextStart": "06:00"
     },
     "favorittv": {
       "channel": "Favorit TV",
-      "current": "Glasul cântecelor noastre",
-      "start": "00:00",
-      "end": "03:00",
-      "next": "Sala Radio – Concert aniversar Maria Butila",
-      "nextStart": "03:00"
+      "current": "Sala Radio – Concert aniversar Maria Butila",
+      "start": "03:00",
+      "end": "06:00",
+      "next": "Spectacol Radio – Lia Bologa",
+      "nextStart": "06:00"
     },
     "filmbox": {
       "channel": "FilmBox",
-      "current": "Camelot",
-      "start": "00:20",
-      "end": "01:50",
-      "next": "Cavalerul de oțel",
-      "nextStart": "01:50"
+      "current": "Night board",
+      "start": "05:20",
+      "end": "05:40",
+      "next": "Connor, câinele militar",
+      "nextStart": "05:40"
     },
     "filmboxextra": {
       "channel": "FilmBox Extra",
-      "current": "Îndrăgostiți",
-      "start": "00:05",
-      "end": "01:40",
-      "next": "Steve Jobs. Omul care a schimbat lumea",
-      "nextStart": "01:40"
+      "current": "Altitudine",
+      "start": "05:15",
+      "end": "06:40",
+      "next": "Night Board",
+      "nextStart": "06:40"
     },
     "filmboxfamily": {
       "channel": "FilmBox Family",
-      "current": "MacGruber",
-      "start": "00:20",
-      "end": "01:50",
-      "next": "Omul care se holba la capre",
-      "nextStart": "01:50"
+      "current": "Night Board",
+      "start": "03:20",
+      "end": "06:30",
+      "next": "Micul magazin al ororilor",
+      "nextStart": "06:30"
     },
     "filmboxpremium": {
       "channel": "FilmBox Premium",
-      "current": "Wildcat",
-      "start": "23:50",
-      "end": "01:30",
-      "next": "Răzbunarea asasinului",
-      "nextStart": "01:30"
+      "current": "Talea",
+      "start": "05:10",
+      "end": "06:25",
+      "next": "Mica sirenă",
+      "nextStart": "06:25"
     },
     "filmcafe": {
       "channel": "Film Cafe",
-      "current": "Ziua Z: Apocalipsa",
-      "start": "23:50",
-      "end": "02:25",
-      "next": "Butcher's Crossing",
-      "nextStart": "02:25"
+      "current": "Close Up",
+      "start": "05:10",
+      "end": "06:00",
+      "next": "Zoom In",
+      "nextStart": "06:00"
     },
     "filmnow": {
       "channel": "Film Now",
-      "current": "Un roman de duzină",
-      "start": "00:10",
-      "end": "01:55",
-      "next": "Joker",
-      "nextStart": "01:55"
+      "current": "Cel mai tare șef",
+      "start": "03:50",
+      "end": "05:45",
+      "next": "Fantoma mea iubită",
+      "nextStart": "05:45"
     },
     "happychannel": {
       "channel": "Happy Channel",
-      "current": "Micuta raza de soare",
-      "start": "00:00",
-      "end": "01:00",
-      "next": "Dragoste și ură",
-      "nextStart": "01:00"
+      "current": "Lacrimi la Marea Neagră",
+      "start": "05:15",
+      "end": "06:00",
+      "next": "Happy Café",
+      "nextStart": "06:00"
     },
     "hbo": {
       "channel": "HBO",
-      "current": "G20",
-      "start": "00:31",
-      "end": "02:20",
-      "next": "MUMIA de la Lee Cronin",
-      "nextStart": "02:20"
+      "current": "Normal",
+      "start": "04:31",
+      "end": "06:00",
+      "next": "Așa am ajuns la tine",
+      "nextStart": "06:00"
     },
     "hbo2": {
       "channel": "HBO 2",
-      "current": "M3GAN",
-      "start": "00:07",
-      "end": "01:46",
-      "next": "Fugi!",
-      "nextStart": "01:46"
+      "current": "Fără zgomot 2",
+      "start": "05:26",
+      "end": "07:00",
+      "next": "Spioana",
+      "nextStart": "07:00"
     },
     "hbo3": {
       "channel": "HBO 3",
-      "current": "C.B. Strike",
-      "start": "00:55",
-      "end": "01:55",
-      "next": "O luptă după alta",
-      "nextStart": "01:55"
+      "current": "Aleea groazei",
+      "start": "04:35",
+      "end": "07:00",
+      "next": "King Arthur: Legenda sabiei",
+      "nextStart": "07:00"
     },
     "hgtv": {
       "channel": "HGTV",
-      "current": "Vânătorii de case: Paradisul imobiliar",
-      "start": "00:30",
-      "end": "01:00",
-      "next": "Specialiștii renovărilor rapide",
-      "nextStart": "01:00"
+      "current": "Renovări pe plus sau minus: Atlanta",
+      "start": "05:30",
+      "end": "06:00",
+      "next": "Ne mutăm pe o insulă",
+      "nextStart": "06:00"
     },
     "inedittv": {
       "channel": "Inedit TV",
@@ -469,34 +469,34 @@
     "jimjam": {
       "channel": "JimJam",
       "current": "Bing",
-      "start": "00:45",
-      "end": "01:00",
-      "next": "Thomas şi prietenii săi",
-      "nextStart": "01:00"
+      "start": "05:37",
+      "end": "05:44",
+      "next": "Bing",
+      "nextStart": "05:44"
     },
     "jobtv": {
       "channel": "Job TV",
       "current": "Preluare Party Mix Tv",
-      "start": "00:30",
-      "end": "02:30",
-      "next": "Preluare Party Mix Tv",
-      "nextStart": "02:30"
+      "start": "02:30",
+      "end": "07:30",
+      "next": "Jobul zilei",
+      "nextStart": "07:30"
     },
     "kanald": {
       "channel": "Kanal D",
-      "current": "Eroi dincolo de moarte",
-      "start": "23:00",
-      "end": "01:00",
-      "next": "Știrile Kanal D",
-      "nextStart": "01:00"
+      "current": "În căutarea adevărului",
+      "start": "05:00",
+      "end": "06:30",
+      "next": "Apel la consilier",
+      "nextStart": "06:30"
     },
     "kisstv": {
       "channel": "Kiss TV",
-      "current": "Big Beats",
-      "start": "21:00",
-      "end": "02:00",
-      "next": "Kiss By Night",
-      "nextStart": "02:00"
+      "current": "Kiss By Night",
+      "start": "02:00",
+      "end": "06:00",
+      "next": "Rise & Kiss",
+      "nextStart": "06:00"
     },
     "magictv": {
       "channel": "Magic TV",
@@ -508,171 +508,171 @@
     },
     "metropolatv": {
       "channel": "Metropola TV",
-      "current": "Bun la vorba",
-      "start": "00:30",
-      "end": "02:00",
-      "next": "Știri",
-      "nextStart": "02:00"
+      "current": "City Break",
+      "start": "05:00",
+      "end": "06:00",
+      "next": "Curat",
+      "nextStart": "06:00"
     },
     "mezzo": {
       "channel": "Mezzo",
-      "current": "Tchaikovsky: Eugene Onegin - Teatro Real, Madrid",
-      "start": "23:34",
-      "end": "02:09",
-      "next": "Paco de Lucia, Light & Shade",
-      "nextStart": "02:09"
+      "current": "Rocío Molina, Guitar Trilogy I: Inicio (Uno)",
+      "start": "04:39",
+      "end": "05:49",
+      "next": "Joaquín Achúcarro - Chopin, Grieg, Brahms, Rachmaninov, Scriabin, Liszt",
+      "nextStart": "05:49"
     },
     "minimax": {
       "channel": "Minimax",
-      "current": "Surorile",
-      "start": "00:50",
-      "end": "01:05",
-      "next": "Surorile",
-      "nextStart": "01:05"
+      "current": "ALVINNN!!! și veverițele",
+      "start": "05:35",
+      "end": "05:45",
+      "next": "ALVINNN!!! și veverițele",
+      "nextStart": "05:45"
     },
     "moldovatv": {
       "channel": "Moldova TV",
-      "current": "Fim",
-      "start": "00:30",
-      "end": "01:00",
-      "next": "Film",
-      "nextStart": "01:00"
+      "current": "Chic Cu Simonik",
+      "start": "05:30",
+      "end": "06:00",
+      "next": "Săptămâna De Știri",
+      "nextStart": "06:00"
     },
     "nationaltv": {
       "channel": "Național TV",
-      "current": "Jaf în stil american",
-      "start": "23:00",
-      "end": "01:00",
-      "next": "Poama acră",
-      "nextStart": "01:00"
+      "current": "Baronii",
+      "start": "05:30",
+      "end": "06:00",
+      "next": "Vouă",
+      "nextStart": "06:00"
     },
     "nickelodeon": {
       "channel": "Nickelodeon",
-      "current": "Poveștile Țestoaselor Ninja",
-      "start": "00:00",
-      "end": "01:10",
-      "next": "SpongeBob Pantaloni Pătrați",
-      "nextStart": "01:10"
+      "current": "Casa Loud",
+      "start": "05:20",
+      "end": "05:40",
+      "next": "Casa Loud",
+      "nextStart": "05:40"
     },
     "nickjr": {
       "channel": "Nick Jr.",
-      "current": "Familia Barbapapa",
-      "start": "00:55",
-      "end": "01:15",
-      "next": "Rubble și echipa lui",
-      "nextStart": "01:15"
+      "current": "Domnul Crocodil",
+      "start": "05:25",
+      "end": "05:50",
+      "next": "Familia Barbapapa",
+      "nextStart": "05:50"
     },
     "nicktoons": {
       "channel": "Nicktoons",
-      "current": "Poveștile Țestoaselor Ninja",
-      "start": "00:50",
-      "end": "01:10",
-      "next": "Transformers Scântei pe Pământ",
-      "nextStart": "01:10"
+      "current": "SpongeBob Pantaloni Pătrați",
+      "start": "05:15",
+      "end": "05:40",
+      "next": "SpongeBob Pantaloni Pătrați",
+      "nextStart": "05:40"
     },
     "orizonttv": {
       "channel": "Orizont TV",
-      "current": "Paraclisul",
-      "start": "00:00",
-      "end": "01:00",
+      "current": "Muzică",
+      "start": "01:00",
+      "end": "06:00",
       "next": "Muzică",
-      "nextStart": "01:00"
+      "nextStart": "06:00"
     },
     "partymix": {
       "channel": "Party Mix",
-      "current": "Să petrecem până-n zori",
-      "start": "00:00",
-      "end": "01:00",
-      "next": "Să petrecem până-n zori",
-      "nextStart": "01:00"
+      "current": "Dimineța pe răcoare, perecere în pijamale",
+      "start": "05:00",
+      "end": "06:00",
+      "next": "Dimineța pe răcoare, perecere în pijamale",
+      "nextStart": "06:00"
     },
     "primanews": {
       "channel": "Prima News",
-      "current": "Viitor Pt Romania",
-      "start": "00:00",
-      "end": "02:00",
-      "next": "Proiect De Tara!",
-      "nextStart": "02:00"
+      "current": "Cu Iosif Pe Coclauri",
+      "start": "05:00",
+      "end": "07:00",
+      "next": "Punctul Rosu In Sanatate Podcast Cotidianul",
+      "nextStart": "07:00"
     },
     "primasport1": {
       "channel": "Prima Sport 1",
-      "current": "FC U Cluj – ACS Sepsi OSK Sf. Ghoerghe",
-      "start": "00:15",
-      "end": "02:15",
+      "current": "Fotbal Show",
+      "start": "04:45",
+      "end": "06:15",
       "next": "Ştirile Prima Sport",
-      "nextStart": "02:15"
+      "nextStart": "06:15"
     },
     "primasport2": {
       "channel": "Prima Sport 2",
-      "current": "Ştirile Prima Sport",
-      "start": "00:45",
-      "end": "01:00",
-      "next": "Levante – Racing Santander",
-      "nextStart": "01:00"
+      "current": "REZUMATE UEFA EUROPA / CONFERENCE LEAGUE",
+      "start": "05:00",
+      "end": "06:00",
+      "next": "Rezumate UEFA Champions League",
+      "nextStart": "06:00"
     },
     "primasport3": {
       "channel": "Prima Sport 3",
-      "current": "Alanyaspor – Konyaspor",
-      "start": "23:30",
-      "end": "01:30",
-      "next": "Rezumate Uefa Champions League",
-      "nextStart": "01:30"
+      "current": "Bremen – Gladbach",
+      "start": "05:30",
+      "end": "07:30",
+      "next": "Corvinul – Farul",
+      "nextStart": "08:15"
     },
     "primasport4": {
       "channel": "Prima Sport 4",
-      "current": "Moto Gp Mp Al Valenciei",
-      "start": "00:00",
-      "end": "02:30",
-      "next": "Moto Gp Mp Al Valenciei",
-      "nextStart": "02:30"
+      "current": "Levante – Racing Santander",
+      "start": "05:15",
+      "end": "07:15",
+      "next": "Știrile Prima Sport",
+      "nextStart": "07:15"
     },
     "primasport5": {
       "channel": "Prima Sport 5",
-      "current": "Alanyaspor – Konyaspor",
-      "start": "23:00",
-      "end": "01:00",
-      "next": "Tenis Atp",
-      "nextStart": "01:00"
+      "current": "Tenis Atp",
+      "start": "05:00",
+      "end": "07:00",
+      "next": "Monza – Fiorentina",
+      "nextStart": "07:00"
     },
     "primatv": {
       "channel": "Prima TV",
-      "current": "Exclusiv VIP",
-      "start": "00:30",
-      "end": "02:30",
-      "next": "Sclava Isaura",
-      "nextStart": "02:30"
+      "current": "Elisa",
+      "start": "05:00",
+      "end": "06:00",
+      "next": "Focus",
+      "nextStart": "06:00"
     },
     "proarena": {
       "channel": "Pro Arena",
-      "current": "Scorpion",
-      "start": "00:30",
-      "end": "01:30",
-      "next": "NCIS: Los Angeles",
-      "nextStart": "01:30"
+      "current": "La bloc",
+      "start": "03:45",
+      "end": "06:00",
+      "next": "Pe urmele antichităților",
+      "nextStart": "06:00"
     },
     "procinema": {
       "channel": "Pro Cinema",
-      "current": "Cei care privesc",
-      "start": "23:30",
-      "end": "01:30",
-      "next": "Gladiatorul",
-      "nextStart": "01:30"
+      "current": "La bloc",
+      "start": "05:00",
+      "end": "05:45",
+      "next": "Batem palma?",
+      "nextStart": "05:45"
     },
     "protv": {
       "channel": "PRO TV",
-      "current": "Costumul",
-      "start": "00:15",
-      "end": "02:30",
-      "next": "Las fierbinți",
-      "nextStart": "02:30"
+      "current": "Vorbeşte lumea",
+      "start": "04:15",
+      "end": "06:00",
+      "next": "Lecţii de viaţă",
+      "nextStart": "06:00"
     },
     "realitateaplus": {
       "channel": "Realitatea Plus",
-      "current": "Ediție specială",
-      "start": "00:00",
-      "end": "02:00",
-      "next": "Primetime news",
-      "nextStart": "02:00"
+      "current": "Jurnal",
+      "start": "05:00",
+      "end": "07:00",
+      "next": "Plus Matinal",
+      "nextStart": "07:00"
     },
     "rocktv": {
       "channel": "Rock TV",
@@ -684,99 +684,99 @@
     },
     "romaniatv": {
       "channel": "România TV",
-      "current": "Ştirile România TV",
-      "start": "00:00",
-      "end": "01:00",
-      "next": "România de poveste",
-      "nextStart": "01:00"
+      "current": "România exclusiv",
+      "start": "04:00",
+      "end": "06:00",
+      "next": "Ştirile România TV",
+      "nextStart": "06:00"
     },
     "sperantatv": {
       "channel": "Speranța TV",
-      "current": "Zi de zi cu speranță (r)",
-      "start": "00:00",
-      "end": "02:00",
-      "next": "Dilemele credintei (r)",
-      "nextStart": "02:00"
+      "current": "Povești nespuse (r)",
+      "start": "05:30",
+      "end": "06:30",
+      "next": "Răscruce (r)",
+      "nextStart": "06:30"
     },
     "taraftv": {
       "channel": "Taraf TV",
       "current": "Videodedicaţii",
-      "start": "00:00",
-      "end": "01:00",
+      "start": "01:00",
+      "end": "08:30",
       "next": "Videodedicaţii",
-      "nextStart": "01:00"
+      "nextStart": "08:30"
     },
     "traceurban": {
       "channel": "Trace Urban",
-      "current": "STREET CRED",
-      "start": "00:00",
-      "end": "01:00",
-      "next": "TRACE BY NIGHT",
-      "nextStart": "01:00"
+      "current": "Hits & Lyrics",
+      "start": "05:00",
+      "end": "06:00",
+      "next": "GOOD MORNING TRACE",
+      "nextStart": "06:00"
     },
     "tralala": {
       "channel": "TraLaLa",
-      "current": "Noapte bună, somn ușor",
-      "start": "22:00",
-      "end": "01:00",
-      "next": "Carusel muzical (reluare)",
-      "nextStart": "01:00"
+      "current": "Top Tralala (reluare)",
+      "start": "05:00",
+      "end": "08:00",
+      "next": "Un’ doi suntem vioi",
+      "nextStart": "08:00"
     },
     "tvpaprika": {
       "channel": "TV Paprika",
       "current": "Silvia: Bucătăria italiană",
-      "start": "00:35",
-      "end": "01:05",
-      "next": "Silvia: Bucătăria italiană",
-      "nextStart": "01:05"
+      "start": "05:30",
+      "end": "06:00",
+      "next": "Crăciunul la TV Paprika",
+      "nextStart": "06:00"
     },
     "tvr1": {
       "channel": "TVR 1",
-      "current": "TVR 70",
-      "start": "00:00",
-      "end": "01:30",
-      "next": "Un zâmbet 16:9",
-      "nextStart": "01:30"
+      "current": "Folclor TVR 70",
+      "start": "04:00",
+      "end": "06:00",
+      "next": "TVR 70",
+      "nextStart": "06:00"
     },
     "tvr2": {
       "channel": "TVR 2",
-      "current": "La duel",
-      "start": "00:15",
-      "end": "02:10",
-      "next": "Îmblânzitoarea de cai",
-      "nextStart": "02:10"
+      "current": "România... în bucate",
+      "start": "05:25",
+      "end": "06:00",
+      "next": "E vremea ta!",
+      "nextStart": "06:00"
     },
     "utv": {
       "channel": "UTV",
-      "current": "All About Music",
-      "start": "14:00",
-      "end": "01:00",
-      "next": "DND My Night",
-      "nextStart": "01:00"
+      "current": "DND My Night",
+      "start": "01:00",
+      "end": "07:00",
+      "next": "Music Brunch",
+      "nextStart": "07:00"
     },
     "viasatexplore": {
       "channel": "Viasat Explore",
-      "current": "În căutarea filonului pierdut",
-      "start": "00:00",
-      "end": "01:00",
-      "next": "Aurul înghețat",
-      "nextStart": "01:00"
+      "current": "Camionagii la început de drum",
+      "start": "04:50",
+      "end": "05:45",
+      "next": "Căutătorii de aur din Australia",
+      "nextStart": "05:45"
     },
     "viasathistory": {
       "channel": "Viasat History",
-      "current": "Secretele mașinăriei de război naziste",
-      "start": "00:00",
-      "end": "01:00",
-      "next": "Pompei: Noi săpături arheologice",
-      "nextStart": "01:00"
+      "current": "Pompei: Noi săpături arheologice",
+      "start": "04:45",
+      "end": "06:00",
+      "next": "Secretele mașinăriei de război naziste",
+      "nextStart": "06:00"
     },
     "warnertv": {
       "channel": "Warner TV",
-      "current": "RocknRolla",
-      "start": "00:50",
-      "end": "03:00",
-      "next": "Orfanii",
-      "nextStart": "03:00"
+      "current": "Creatorii de miracole",
+      "start": "05:20",
+      "end": "06:00",
+      "next": "Creatorii de miracole",
+      "nextStart": "06:00"
     }
   }
 }
